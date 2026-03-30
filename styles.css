@@ -1,0 +1,178 @@
+/* WakaTime in Obsidian Styles */
+
+.wakatime-card {
+	padding: 1em;
+	border-radius: 8px;
+	background: var(--background-secondary);
+	margin: 1em 0;
+}
+
+.wakatime-card h4 {
+	margin-top: 0;
+	margin-bottom: 0.5em;
+}
+
+.wakatime-summary {
+	display: grid;
+	grid-template-columns: repeat(auto-fit, minmax(100px, 1fr));
+	gap: 0.5em;
+	margin-bottom: 1em;
+}
+
+.wakatime-summary-item {
+	background: var(--background-primary);
+	padding: 0.5em;
+	border-radius: 6px;
+	text-align: center;
+}
+
+.wakatime-summary-item .value {
+	font-size: 1.3em;
+	font-weight: bold;
+	color: var(--text-accent);
+}
+
+.wakatime-summary-item .label {
+	font-size: 0.75em;
+	color: var(--text-muted);
+}
+
+.wakatime-chart-container {
+	position: relative;
+	height: 200px;
+	width: 100%;
+}
+
+.wakatime-empty {
+	text-align: center;
+	color: var(--text-muted);
+	padding: 2em;
+}
+
+.wakatime-progress-wrap {
+	margin-top: 1em;
+}
+
+.wakatime-progress-label {
+	font-size: 0.85em;
+	color: var(--text-muted);
+	margin-bottom: 0.3em;
+}
+
+.wakatime-progress-bar-bg {
+	background: var(--background-primary);
+	border-radius: 999px;
+	height: 8px;
+	overflow: hidden;
+}
+
+.wakatime-progress-bar-fill {
+	background: var(--text-accent);
+	height: 100%;
+	border-radius: 999px;
+	transition: width 0.3s ease;
+}
+
+.wakatime-file-list {
+	margin: 0.5em 0;
+	padding-left: 1.5em;
+	font-size: 0.9em;
+}
+
+.wakatime-file-list li {
+	margin: 0.3em 0;
+	color: var(--text-muted);
+}
+
+/* Heatmap Styles */
+.wakatime-heatmap {
+	margin-top: 1em;
+}
+
+.wakatime-heatmap-months {
+	display: flex;
+	gap: 4px;
+	margin-left: 28px;
+	margin-bottom: 4px;
+}
+
+.wakatime-heatmap-month {
+	font-size: 0.7em;
+	color: var(--text-muted);
+	width: 60px;
+}
+
+.wakatime-heatmap-grid-container {
+	display: flex;
+	gap: 4px;
+}
+
+.wakatime-heatmap-day-labels {
+	display: flex;
+	flex-direction: column;
+	gap: 2px;
+	width: 24px;
+}
+
+.wakatime-heatmap-day-label {
+	font-size: 0.65em;
+	color: var(--text-muted);
+	height: 10px;
+	line-height: 10px;
+}
+
+.wakatime-heatmap-grid {
+	display: flex;
+	gap: 2px;
+	overflow-x: auto;
+}
+
+.wakatime-heatmap-week {
+	display: flex;
+	flex-direction: column;
+	gap: 2px;
+}
+
+.wakatime-heatmap-cell {
+	width: 10px;
+	height: 10px;
+	border-radius: 2px;
+	background-color: var(--background-primary);
+}
+
+.wakatime-heatmap-cell.empty {
+	background-color: transparent;
+}
+
+.wakatime-heatmap-cell.level-0 {
+	background-color: var(--background-primary);
+}
+
+.wakatime-heatmap-cell.level-1 {
+	background-color: color-mix(in srgb, var(--text-accent) 20%, var(--background-primary));
+}
+
+.wakatime-heatmap-cell.level-2 {
+	background-color: color-mix(in srgb, var(--text-accent) 40%, var(--background-primary));
+}
+
+.wakatime-heatmap-cell.level-3 {
+	background-color: color-mix(in srgb, var(--text-accent) 60%, var(--background-primary));
+}
+
+.wakatime-heatmap-cell.level-4 {
+	background-color: var(--text-accent);
+}
+
+.wakatime-heatmap-legend {
+	display: flex;
+	align-items: center;
+	gap: 4px;
+	margin-top: 0.5em;
+	font-size: 0.7em;
+	color: var(--text-muted);
+}
+
+.wakatime-heatmap-legend-label {
+	margin: 0 4px;
+}
